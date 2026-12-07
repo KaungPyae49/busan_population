@@ -121,10 +121,10 @@ st.markdown("""
 
 
 # ==================================================
-# 부산대학교 헤더
+# 대학교 헤더
 # ==================================================
 
-logo_path = Path("assets/pusan_logo.png")
+logo_path = Path("assets/inje_logo.png")
 
 col1, col2, col3, col4 = st.columns(
     [0.12, 0.36, 0.26, 0.26],
@@ -135,13 +135,13 @@ with col1:
     if logo_path.exists():
         st.image(str(logo_path), width=85)
     else:
-        st.warning("로고 파일을 찾을 수 없습니다.")
+        st.warning("인제대학교 로고 파일을 찾을 수 없습니다.")
 
 with col2:
     st.markdown(
         """
-        <div class="university-name">부산대학교</div>
-        <div class="project-label">사회과학대학</div>
+        <div class="university-name">인제대학교</div>
+        <div class="project-label">외국인 학습버디 프로그램</div>
         """,
         unsafe_allow_html=True
     )
@@ -153,9 +153,9 @@ with col3:
             border-left: 1px solid #DCE3EC;
             padding-left: 20px;
         ">
-            <div class="student-name">까웅 삐에 손 윈</div>
-            <div class="student-major">행정학과</div>
-            <div class="student-number">학번: 202305224</div>
+            <div class="student-name">김태헌</div>
+            <div class="student-major">컴퓨터 공학과</div>
+            <div class="student-number">학번: 20243509 </div>
         </div>
         """,
         unsafe_allow_html=True
@@ -168,9 +168,9 @@ with col4:
             border-left: 1px solid #DCE3EC;
             padding-left: 20px;
         ">
-            <div class="student-name">까웅 세잇 린</div>
-            <div class="student-major">미디어커뮤니케이션학과</div>
-            <div class="student-number">학번: 202406268</div>
+            <div class="student-name">진니저뚜</div>
+            <div class="student-major">컴퓨터.AI계열</div>
+            <div class="student-number">학번: 20262526</div>
         </div>
         """,
         unsafe_allow_html=True
