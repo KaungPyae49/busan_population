@@ -124,7 +124,7 @@ st.markdown("""
 # 대학교 헤더
 # ==================================================
 
-logo_path = Path("assets/inje_logo.png")
+logo_path = Path("assets/inje_logo.jpg")
 
 col1, col2, col3, col4 = st.columns(
     [0.12, 0.36, 0.26, 0.26],
